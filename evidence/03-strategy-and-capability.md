@@ -18,7 +18,23 @@ The map is the team's strategy anchor. It connects products, shared capabilities
 
 **What to inspect:** the product-to-capability relationships, reusable assets and the distinction between current capability and work still being developed or explored.
 
-<!-- Screenshot slot: ../assets/06-aipc-capability-map.png -->
+![Selected product relationships in the capability map](../assets/aipc-products.jpg)
+
+*Captured 2 December 2026 from the [capability map](https://aipc-map.up.railway.app/map), with the Eval Flywheel relationship selected. This crop shows product relationships as configured in the strategy artefact. Grey nodes are outside the selection, not evidence of inactive or undelivered products.*
+
+![Selected capability relationships in the map](../assets/aipc-capabilities.jpg)
+
+*Captured 2 December 2026 from the [same map](https://aipc-map.up.railway.app/map). The selected relationships explain the intended capability connections. They are configuration and strategy evidence, not proof that each connection is implemented or has produced value.*
+
+![Selected reusable artefacts in the map](../assets/aipc-reusable-artefacts.jpg)
+
+*Captured 2 December 2026 from the [same map](https://aipc-map.up.railway.app/map). This crop shows reusable-artefact relationships associated with the selection. A represented relationship does not establish reuse by another team or a completed transfer.*
+
+![Eval Flywheel artefact detail and recorded status](../assets/aipc-eval-artefact.jpg)
+
+*Captured 2 December 2026 from the [same map](https://aipc-map.up.railway.app/map). The detail records “Usable”, “Candidate” and “alpha” labels. These are the artefact's recorded statuses and do not by themselves establish production maturity, accepted platform ownership or adoption.*
+
+The [screenshot manifest](05-screenshot-manifest.md) records sources and interpretation limits.
 
 ## A realised example
 

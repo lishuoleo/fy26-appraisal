@@ -2,7 +2,7 @@
 
 This repository supports Leo LI's FY2026 self-evaluation. It brings together public acknowledgements, working artefacts and a concise account of the decisions they illustrate. The Appraise submission contains the complete assessment narrative; these pages provide supporting evidence for readers who want to inspect it.
 
-Evidence reviewed to **2 December 2026**.
+Evidence reviewed to **2 December 2026**. The collection includes **12 reviewed screenshots**, each captioned and recorded in the [screenshot manifest](evidence/05-screenshot-manifest.md).
 
 ## Evidence index
 

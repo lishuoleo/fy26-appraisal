@@ -8,7 +8,7 @@ I helped connect MOE's evaluation work with the central AI Programme, bringing a
 
 Two official sources corroborate the organisational result:
 
-- [AI Assurance acknowledgements](https://assurance.ai.tech.gov.sg/acknowledgements) identifies DXD/MOE as a design partner and credits early testing and feature contributions that improved evaluations for users.
+- [AI Assurance acknowledgements](https://assurance.ai.tech.gov.sg/acknowledgements) identify DXD/MOE as a design partner and credits early testing and feature contributions that improved evaluations for users.
 - [The central Programme's Litmus 2.0 release account](https://view.ducks.ai.tech.gov.sg/d/assuranceai/#2) acknowledges the progression of MOE's evaluation prototype into Litmus 2.0, released in beta on 21 October 2026.
 
 ## What the sources establish
@@ -19,9 +19,10 @@ They do not independently attribute every contribution to me, establish sustaine
 
 ## Visual evidence
 
-Screenshots will accompany these links once reviewed for public sharing. The official pages remain the primary sources.
+![AI Assurance acknowledgement of DXD/MOE's contribution](../assets/litmus-moe-acknowledgement.jpg)
 
-<!-- Screenshot slot: ../assets/01-litmus-acknowledgements.png -->
-<!-- Screenshot slot: ../assets/02-litmus-release.png -->
+*Captured 2 December 2026 from the [production acknowledgement page](https://assurance.ai.tech.gov.sg/acknowledgements). The page credits DXD/MOE as a design partner for early testing and feature contributions. It corroborates the organisational contribution; it does not independently establish my individual share, adoption or savings.*
+
+See the [screenshot manifest](05-screenshot-manifest.md) for source and interpretation details.
 
 Reviewed: 2 December 2026.
