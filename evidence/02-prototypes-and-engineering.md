@@ -8,13 +8,13 @@ These working artefacts show how I made technical and operating questions concre
 
 [Open the evaluation prototype](https://eval-flywheel-alpha.up.railway.app/)
 
-**My contribution:** I built the prototype to make policy-based AI evaluation tangible. It provides a concrete basis for discussing how a natural-language policy becomes explicit evaluation criteria.
+**My contribution:** I built the front-end prototype to make policy-based AI evaluation tangible, drawing on scientific work provided by the team. It provides a concrete basis for discussing how a natural-language policy becomes explicit evaluation criteria.
 
 **What to inspect:** the configuration of evaluation dimensions, policy-building view, generated rubric and presentation of evaluation results.
 
 ![Evaluation dimensions configured for Markly](../assets/eval-dimensions.jpg)
 
-*Captured 2 December 2026 from the [evaluation lab](https://eval-flywheel-alpha.up.railway.app/evaluation-lab). This Markly view shows evaluation configuration and explicitly reports “No evals yet”. It demonstrates configuration, not completed evaluation or measured product quality.*
+*Captured 2 December 2026 from the [Markly entity page](https://eval-flywheel-alpha.up.railway.app/entities/cmlt5efos000z0pobdk42izz4). This Markly view shows evaluation configuration and explicitly reports “No evals yet”. It demonstrates configuration, not completed evaluation or measured product quality.*
 
 ![Policy builder for the seeded factual-accuracy example](../assets/eval-policy-builder.jpg)
 
@@ -26,7 +26,7 @@ These working artefacts show how I made technical and operating questions concre
 
 ![Results display for the seeded evaluation example](../assets/eval-results.jpg)
 
-*Captured 2 December 2026 from the [seeded example](https://eval-flywheel-alpha.up.railway.app/detector-builder?dimensionId=seed-factual-accuracy). The view demonstrates the presentation of results. Displayed F1 and sample counts belong to this example and must not be read as production quality, adoption or impact.*
+*Captured 2 December 2026 using the [evaluation lab entry point](https://eval-flywheel-alpha.up.railway.app/evaluation-lab), then selecting MathTutorBot → FactualAccuracy → Results. The view demonstrates the presentation of results for the selected seeded example. Displayed F1 and sample counts belong to this example and must not be read as production quality, adoption or impact.*
 
 **Evidence boundary:** this is a prototype. Its interface does not establish detector reliability or production monitoring. This application is not itself Litmus 2.0.
 
